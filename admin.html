@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel | TaskNova</title>
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="admin.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'> <!-- Boxicons -->
+</head>
+<body>
+    <div class="dashboard-layout">
+        <aside class="sidebar">
+            <div class="logo">Task<span>Nova</span> Admin</div>
+            <nav class="side-nav">
+                <a href="#" class="active"><i class='bx bx-shield-quarter'></i> Admin Stats</a>
+                <a href="../user/dashboard.html"><i class='bx bx-arrow-back'></i> User View</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="dash-header">
+                <h1>Global Overview</h1>
+                <p>Monitor all user activities and tasks.</p>
+            </header>
+
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <i class='bx bx-group icon-bg'></i>
+                    <h3>Total Users</h3>
+                    <p id="total-users">0</p>
+                </div>
+                <div class="stat-card">
+                    <i class='bx bx-list-check icon-bg'></i>
+                    <h3>Total Tasks</h3>
+                    <p id="total-tasks-all">0</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script type="module" src="admin.js"></script>
+</body>
+</html>
